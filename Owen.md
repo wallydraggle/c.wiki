@@ -1,0 +1,1 @@
+ha! i met an Owen Taylor a few weeks ago who worked on gyros in the 50' and 60's. and on AI at Bendix before wiki had a wick.
